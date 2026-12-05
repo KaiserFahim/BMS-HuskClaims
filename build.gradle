@@ -2,7 +2,7 @@ import org.apache.tools.ant.filters.ReplaceTokens
 
 plugins {
     id 'com.gradleup.shadow' version '9.4.1'
-    id 'dev.yumi.gradle.licenser' version '3.0.1' apply false
+    id 'dev.yumi.gradle.licenser' version '4.0.0' apply false
 
 
     id 'org.ajoberstar.grgit' version '5.3.2'
